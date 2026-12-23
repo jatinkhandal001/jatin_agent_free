@@ -1,0 +1,4 @@
+{
+  "comment": "MCP servers are configured by the MCP client/host you choose. This is an example registry, not an active MCP runtime.",
+  "servers": []
+}
